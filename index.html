@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pathology Reference Hub · KH Medi Check</title>
+  <meta name="description" content="한국건강관리협회 병리과 진단 참고 허브 — 위·대장·유방·갑상선 조직생검 및 자궁경부·갑상선·요 세포병리 국제 공인 진단 기준, 감별진단, 디지털 슬라이드, 참고 사이트, 협회 내규 및 자문 증례 관리">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#141A5E">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#app">본문 바로가기</a>
+
+  <!-- 1. 상단 유틸리티 바 (의학 포털형 보조 메뉴) -->
+  <div class="utility-bar">
+    <div class="wrap utility-inner">
+      <nav class="utility-links" aria-label="보조 메뉴">
+        <a href="https://www.kahp.or.kr/" target="_blank" rel="noopener">한국건강관리협회</a>
+        <a href="#/rules">협회 내규·관련 정보</a>
+        <a href="#/links">참고 사이트 (19)</a>
+        <a href="#/atlas">디지털 슬라이드</a>
+        <a href="#/cases">자문 증례 엑셀</a>
+      </nav>
+      <span class="utility-badge">KH Medi Check 병리과 · 진단 참고용</span>
+    </div>
+  </div>
+
+  <!-- 2. 고정 글로벌 헤더 (애플형 글래스모피즘 + KH Medi Check 로고) -->
+  <header class="site-header" id="siteHeader">
+    <div class="wrap header-inner">
+      <a class="brand" href="#/" aria-label="Pathology Reference Hub 홈으로 이동">
+        <img src="img/kh-medicheck-logo.png" alt="KH Medi Check 로고" width="560" height="105">
+        <span class="brand-sep" aria-hidden="true"></span>
+        <span class="brand-name">
+          <strong>Pathology Reference Hub</strong>
+          <small>한국건강관리협회 병리과</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="주 메뉴">
+        <a href="#/go/histo" data-nav="histo">조직병리</a>
+        <a href="#/go/cyto" data-nav="cyto">세포병리</a>
+        <a href="#/go/chapters" data-nav="chapters">진단 색인</a>
+        <a href="#/atlas" data-nav="atlas">슬라이드</a>
+        <a href="#/links" data-nav="links">참고 사이트</a>
+        <a href="#/rules" data-nav="rules">협회 내규</a>
+        <a href="#/cases" data-nav="cases">자문 증례</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="search-trigger" type="button" data-open-search aria-label="통합 검색 열기 (단축키 /)">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
+          <span class="search-trigger-label">검색</span>
+          <kbd>/</kbd>
+        </button>
+        <button class="icon-btn menu-btn" type="button" id="menuToggleBtn" aria-label="전체 메뉴 열기" aria-expanded="false" aria-controls="mobileDrawer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 3. 한 줄 공지 띠 -->
+  <div class="notice-strip" role="note">
+    <div class="wrap notice-inner">
+      <span class="notice-dot" aria-hidden="true"></span>
+      <p>본 허브는 WHO 5판 · Bethesda(2014/2023) · The Paris System 2.0 원문을 요약한 병리과 참고 자료입니다. 최종 판정은 원문 기준서 및 협회 내규를 따릅니다.</p>
+    </div>
+  </div>
+
+  <!-- 모바일 서랍 메뉴 -->
+  <div class="drawer" id="mobileDrawer" hidden>
+    <div class="drawer-backdrop" data-close-drawer></div>
+    <div class="drawer-panel" role="dialog" aria-modal="true" aria-label="모바일 전체 메뉴">
+      <div class="drawer-head">
+        <strong>Pathology Reference Hub</strong>
+        <button class="icon-btn" type="button" data-close-drawer aria-label="메뉴 닫기">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+      <nav class="drawer-nav" id="drawerNav" aria-label="전체 메뉴 목록"></nav>
+    </div>
+  </div>
+
+  <!-- 메인 앱 영역 -->
+  <main id="app" tabindex="-1"></main>
+
+  <!-- 푸터 (KH Medi Check 다크 네이비 브랜드 + 3열 사이트맵) -->
+  <footer class="site-footer">
+    <div class="wrap footer-main">
+      <div class="footer-brand">
+        <img src="img/kh-medicheck-logo-white.png" alt="KH Medi Check" width="560" height="105">
+        <p class="footer-hub-title">Pathology Reference Hub</p>
+        <p class="footer-desc">한국건강관리협회 병리과 공식 진단 참고 포털.<br>국제 공인 조직·세포병리 진단 기준, 감별진단, 디지털 슬라이드 및 자문 증례를 한곳에서 제공합니다.</p>
+      </div>
+
+      <nav class="footer-sitemap" aria-label="사이트맵">
+        <div>
+          <h3>조직병리 생검</h3>
+          <a href="#/organ/stomach">위 생검 (WHO · Vienna)</a>
+          <a href="#/organ/colon">대장 생검 (WHO · ITBCC)</a>
+          <a href="#/organ/breast">유방 침생검 (B분류 · ASCO/CAP)</a>
+          <a href="#/organ/thyroid-histo">갑상선 침생검 (CNB 6범주)</a>
+        </div>
+        <div>
+          <h3>세포병리</h3>
+          <a href="#/organ/cervix">자궁경부 세포 (Bethesda 2014)</a>
+          <a href="#/organ/thyroid-cyto">갑상선 세포 (Bethesda 2023)</a>
+          <a href="#/organ/urine">요 세포 (Paris System 2.0)</a>
+        </div>
+        <div>
+          <h3>허브 기능 · 자료</h3>
+          <a href="#/go/chapters">진단 기준 색인 (빠른 찾기)</a>
+          <a href="#/atlas">디지털 슬라이드 아틀라스</a>
+          <a href="#/links">대표 병리 참고 사이트 (19)</a>
+          <a href="#/rules">한국건강관리협회 내규·관련 정보</a>
+          <a href="#/cases">자문 증례 엑셀 업로드·관리</a>
+        </div>
+      </nav>
+    </div>
+    <div class="footer-legal">
+      <div class="wrap footer-legal-inner">
+        <p>본 사이트는 한국건강관리협회 병리과 의료진의 진단 참고용으로 제작되었으며 환자 진료 안내를 위한 것이 아닙니다. 각 국제 분류 체계의 저작권은 원저자 및 발행 기관(IARC/WHO, ASC, Springer 등)에 있습니다.</p>
+        <p class="copyright">© 2026 Korea Association of Health Promotion (KH Medi Check) · Department of Pathology. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 글로벌 통합 검색 모달 -->
+  <dialog class="modal search-dialog" id="searchDialog" aria-label="통합 검색">
+    <div class="search-modal-card">
+      <div class="search-modal-bar">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
+        <input type="search" id="globalSearchInput" placeholder="진단명(SSL, HSIL, AUS, HGUC), 감별진단, IHC 표지자, 사이트, 병리번호 검색..." aria-label="통합 검색어" autocomplete="off">
+        <button class="pill-btn pill-ghost sm" type="button" id="closeSearchBtn">닫기</button>
+      </div>
+      <div class="search-modal-body" id="globalSearchResults" aria-live="polite"></div>
+    </div>
+  </dialog>
+
+  <!-- 디지털 슬라이드 인터랙티브 뷰어 (Pan & Zoom + 로컬 스캔 이미지 연결) -->
+  <dialog class="modal viewer-dialog" id="slideViewerDialog" aria-label="디지털 슬라이드 뷰어">
+    <div class="viewer-card">
+      <div class="viewer-topbar">
+        <div class="viewer-title-group">
+          <span class="code-pill" id="viewerCode"></span>
+          <div>
+            <h2 id="viewerTitle"></h2>
+            <p id="viewerMeta"></p>
+          </div>
+        </div>
+        <div class="viewer-controls">
+          <button class="icon-btn dark" type="button" id="zoomOutBtn" aria-label="축소">−</button>
+          <span class="zoom-readout" id="zoomReadout">100%</span>
+          <button class="icon-btn dark" type="button" id="zoomInBtn" aria-label="확대">+</button>
+          <button class="pill-btn pill-ghost-dark sm" type="button" id="zoomResetBtn">초기화</button>
+          <button class="icon-btn dark" type="button" id="closeViewerBtn" aria-label="뷰어 닫기">×</button>
+        </div>
+      </div>
+      <div class="viewer-stage" id="viewerStage">
+        <div class="viewer-canvas" id="viewerCanvas"></div>
+      </div>
+      <div class="viewer-footer">
+        <div class="viewer-caption-box">
+          <p id="viewerCaption"></p>
+          <ul class="viewer-findings" id="viewerFindings"></ul>
+        </div>
+        <div class="viewer-actions">
+          <label class="pill-btn pill-outline sm file-label">
+            스캔 이미지 불러오기
+            <input type="file" id="viewerLocalImageInput" accept="image/*" hidden>
+          </label>
+          <a class="pill-btn pill-primary sm" id="viewerAtlasLink" href="#" target="_blank" rel="noopener">공식 웹 아틀라스 보기 ↗</a>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- 토스트 알림 -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- 떠 있는 맨 위로 버튼 -->
+  <button class="to-top" id="toTopBtn" type="button" aria-label="맨 위로 이동">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <!-- Local SheetJS for 100% offline .xlsx/.xls Excel upload & export -->
+  <script src="vendor/xlsx.full.min.js" defer></script>
+  <script src="js/icons.js" defer></script>
+  <script src="js/links.js" defer></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/cases.js" defer></script>
+  <script src="js/app.js" defer></script>
+
+  <!-- PWA: http(s)로 서비스될 때만 오프라인 캐시 서비스워커 등록 (file:// 더블클릭 실행은 그대로) -->
+  <script>
+    if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register("sw.js").catch(function (err) { console.warn("SW 등록 실패", err); });
+        if (navigator.storage && navigator.storage.persist) navigator.storage.persist();
+      });
+    }
+  </script>
+</body>
+</html>

@@ -22,3 +22,9 @@
 - 서버 중지 후 새로고침: #/atlas 렌더링, 슬라이드 52장 전부 캐시 응답, Pretendard·SheetJS 로드 정상.
 - navigator.storage.persisted()는 설치 전 false — Chrome은 앱 설치·사용 빈도에 따라 허용하므로 정상.
 - 로컬 테스트용 .claude/launch.json(pwa-local) 추가.
+
+## 2026-12-06 · GitHub Pages 배포
+- 사용자 결정: GitHub Pages, 공개 저장소 tripj1951/pathology-reference-hub. 외부 출처 슬라이드 22장(Pathology Atlas Canada 10, Papanicolaou Society 2, Wikimedia/Libre Pathology 10) 포함 공개를 사용자가 확인·승인.
+- 무료 Pages는 공개 저장소 필요 → 공개로 생성.
+- 전역 core.autocrlf 때문에 배포 파일 줄바꿈이 바뀌는 것을 막으려 .gitattributes '* -text' 추가.
+- links.js의 기본 인트라넷 주소는 비워 둔 상태로 공개(내부 주소 노출 방지).

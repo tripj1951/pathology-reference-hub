@@ -105,3 +105,17 @@ PathRefHub_Antigravity/
 4. **업데이트 반영**: 서버 파일을 교체하면, 사용자가 앱을 연 뒤 백그라운드에서 새 버전을 받고 **다음 실행 시** 적용됩니다.
 5. **주의**: 자문 증례(localStorage)는 실행 주소(출처)별로 따로 저장됩니다. file:// 더블클릭 버전에서 쓰던 목록은 "엑셀 내보내기 → PWA에서 엑셀 업로드"로 옮기세요. PC·폰 간 자동 동기화는 없습니다.
 6. **로컬 테스트**: `python -m http.server 8765 --bind 127.0.0.1` 후 `http://127.0.0.1:8765` 접속.
+
+### E. 현재 배포처 — GitHub Pages
+- 앱 주소: **https://tripj1951.github.io/pathology-reference-hub/**
+- 저장소: https://github.com/tripj1951/pathology-reference-hub (공개, `main` 브랜치 루트에서 배포)
+- `.gitignore`로 `사진_추가_대체/`, `.claude/`, `*.zip`은 올라가지 않습니다. `.gitattributes`(`* -text`)로 줄바꿈 변환을 꺼 배포 파일이 로컬과 바이트 단위로 같습니다. `.nojekyll`로 Jekyll 처리를 끕니다.
+- **업데이트 절차** (프로젝트 폴더에서):
+  ```powershell
+  python scripts\build_pwa.py
+  git add -A
+  git commit -m "변경 내용 요약"
+  git push
+  ```
+  1–2분 후 사이트에 반영되고, 각 기기는 앱을 한 번 연 다음 실행부터 새 버전을 사용합니다.
+- **보안 주의**: 공개 저장소이므로 `js/links.js`의 `PRH_DEFAULT_INTRANET_URL`에 협회 내부 주소를 넣고 푸시하지 마세요(각자 앱의 "협회 내규" 메뉴에서 입력). 자문 증례 데이터는 기기 안(localStorage)에만 있으며 서버로 전송되지 않습니다.
